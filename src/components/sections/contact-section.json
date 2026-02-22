@@ -1,0 +1,23 @@
+{
+    "collectionName": "components_sections_contact_sections",
+    "info": {
+        "displayName": "ContactSection",
+        "icon": "envelope"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        },
+        "inputPlaceholder": {
+            "type": "string"
+        },
+        "buttonText": {
+            "type": "string"
+        }
+    }
+}

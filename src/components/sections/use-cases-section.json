@@ -1,0 +1,19 @@
+{
+    "collectionName": "components_sections_use_cases_sections",
+    "info": {
+        "displayName": "UseCasesSection",
+        "icon": "briefcase"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "cards": {
+            "type": "component",
+            "repeatable": true,
+            "component": "sections.use-case-card"
+        }
+    }
+}

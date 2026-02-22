@@ -1,0 +1,23 @@
+{
+    "collectionName": "components_sections_global_footprints",
+    "info": {
+        "displayName": "GlobalFootprint",
+        "icon": "globe"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "description": {
+            "type": "text"
+        },
+        "mapImage": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "collectionName": "components_sections_product_cards",
+    "info": {
+        "displayName": "ProductCard",
+        "icon": "credit-card"
+    },
+    "options": {},
+    "attributes": {
+        "number": {
+            "type": "integer"
+        },
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "listItems": {
+            "type": "text"
+        },
+        "link": {
+            "type": "string"
+        }
+    }
+}

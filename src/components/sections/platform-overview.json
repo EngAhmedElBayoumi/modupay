@@ -1,0 +1,18 @@
+{
+    "collectionName": "components_sections_platform_overviews",
+    "info": {
+        "displayName": "PlatformOverview",
+        "icon": "window-maximize"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text",
+            "required": true
+        }
+    }
+}

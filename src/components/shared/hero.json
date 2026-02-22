@@ -1,0 +1,39 @@
+{
+    "collectionName": "components_shared_heroes",
+    "info": {
+        "displayName": "Hero",
+        "icon": "image"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "subtitle": {
+            "type": "string"
+        },
+        "description": {
+            "type": "blocks"
+        },
+        "cta": {
+            "type": "component",
+            "repeatable": false,
+            "component": "shared.link"
+        },
+        "backgroundImage": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "heroImage": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        }
+    }
+}

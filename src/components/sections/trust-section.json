@@ -1,0 +1,22 @@
+{
+    "collectionName": "components_sections_trust_sections",
+    "info": {
+        "displayName": "TrustSection",
+        "icon": "award"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "subtitle": {
+            "type": "string"
+        },
+        "cards": {
+            "type": "component",
+            "repeatable": true,
+            "component": "sections.trust-card"
+        }
+    }
+}

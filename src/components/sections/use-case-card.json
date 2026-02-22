@@ -1,0 +1,25 @@
+{
+    "collectionName": "components_sections_use_case_cards",
+    "info": {
+        "displayName": "UseCaseCard",
+        "icon": "vial"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text",
+            "required": true
+        },
+        "logo": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        }
+    }
+}

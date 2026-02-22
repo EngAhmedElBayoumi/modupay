@@ -1,0 +1,27 @@
+{
+    "collectionName": "components_sections_go_solution_sections",
+    "info": {
+        "displayName": "GoSolutionSection",
+        "icon": "layer-group"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        },
+        "features": {
+            "type": "component",
+            "repeatable": true,
+            "component": "sections.go-solution-feature"
+        },
+        "benefits": {
+            "type": "component",
+            "repeatable": true,
+            "component": "shared.simple-text"
+        }
+    }
+}

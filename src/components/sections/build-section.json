@@ -1,0 +1,25 @@
+{
+    "collectionName": "components_sections_build_sections",
+    "info": {
+        "displayName": "BuildSection",
+        "icon": "tools"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        },
+        "ctaLink": {
+            "type": "string"
+        },
+        "featureCards": {
+            "type": "component",
+            "repeatable": true,
+            "component": "sections.feature-card"
+        }
+    }
+}

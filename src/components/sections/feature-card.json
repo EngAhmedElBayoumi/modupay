@@ -1,0 +1,14 @@
+{
+    "collectionName": "components_sections_feature_cards",
+    "info": {
+        "displayName": "FeatureCard",
+        "icon": "certificate"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        }
+    }
+}

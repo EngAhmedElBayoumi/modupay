@@ -1,0 +1,44 @@
+{
+    "kind": "collectionType",
+    "collectionName": "api_news_articles",
+    "info": {
+        "singularName": "news-article",
+        "pluralName": "news-articles",
+        "displayName": "NewsArticle"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "date": {
+            "type": "date",
+            "required": true
+        },
+        "summary": {
+            "type": "blocks"
+        },
+        "content": {
+            "type": "blocks"
+        },
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "category": {
+            "type": "enumeration",
+            "enum": [
+                "Partnership",
+                "Award",
+                "Product Launch",
+                "Company News"
+            ]
+        }
+    }
+}

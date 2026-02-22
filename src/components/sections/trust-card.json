@@ -1,0 +1,17 @@
+{
+    "collectionName": "components_sections_trust_cards",
+    "info": {
+        "displayName": "TrustCard",
+        "icon": "shield-alt"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        }
+    }
+}

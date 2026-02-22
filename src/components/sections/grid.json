@@ -1,0 +1,21 @@
+{
+    "collectionName": "components_sections_grids",
+    "info": {
+        "displayName": "Grid",
+        "icon": "th"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "subtitle": {
+            "type": "string"
+        },
+        "items": {
+            "type": "component",
+            "repeatable": true,
+            "component": "shared.feature-item"
+        }
+    }
+}

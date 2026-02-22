@@ -1,0 +1,22 @@
+{
+    "collectionName": "components_sections_logo_galleries",
+    "info": {
+        "displayName": "LogoGallery",
+        "icon": "images",
+        "description": ""
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "logos": {
+            "type": "media",
+            "multiple": true,
+            "required": false,
+            "allowedTypes": [
+                "images"
+            ]
+        }
+    }
+}

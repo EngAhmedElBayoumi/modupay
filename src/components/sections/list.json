@@ -1,0 +1,21 @@
+{
+    "collectionName": "components_sections_lists",
+    "info": {
+        "displayName": "List",
+        "icon": "list-ul"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "subtitle": {
+            "type": "string"
+        },
+        "items": {
+            "type": "component",
+            "repeatable": true,
+            "component": "shared.simple-text"
+        }
+    }
+}

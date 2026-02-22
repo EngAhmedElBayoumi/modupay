@@ -1,0 +1,28 @@
+{
+    "kind": "singleType",
+    "collectionName": "api_mobile_app_pages",
+    "info": {
+        "singularName": "mobile-app-page",
+        "pluralName": "mobile-app-pages",
+        "displayName": "MobileAppPage"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "seo": {
+            "type": "component",
+            "repeatable": false,
+            "component": "shared.seo"
+        },
+        "content": {
+            "type": "dynamiczone",
+            "components": [
+                "shared.hero",
+                "sections.grid",
+                "sections.list",
+                "shared.footer-cta"
+            ]
+        }
+    }
+}

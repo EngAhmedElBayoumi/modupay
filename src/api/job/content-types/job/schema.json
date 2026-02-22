@@ -1,0 +1,24 @@
+{
+    "kind": "collectionType",
+    "collectionName": "api_jobs",
+    "info": {
+        "singularName": "job",
+        "pluralName": "jobs",
+        "displayName": "Job"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "location": {
+            "type": "string"
+        },
+        "description": {
+            "type": "blocks"
+        }
+    }
+}

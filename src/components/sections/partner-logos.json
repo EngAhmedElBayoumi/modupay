@@ -1,0 +1,20 @@
+{
+    "collectionName": "components_sections_partner_logos",
+    "info": {
+        "displayName": "PartnerLogos",
+        "icon": "handshake"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "logos": {
+            "type": "media",
+            "multiple": true,
+            "allowedTypes": [
+                "images"
+            ]
+        }
+    }
+}

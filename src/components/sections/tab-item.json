@@ -1,0 +1,32 @@
+{
+    "collectionName": "components_sections_tab_items",
+    "info": {
+        "displayName": "TabItem",
+        "icon": "folder"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        },
+        "features": {
+            "type": "component",
+            "repeatable": true,
+            "component": "shared.feature-item"
+        },
+        "benefits": {
+            "type": "component",
+            "repeatable": true,
+            "component": "shared.simple-text"
+        },
+        "items": {
+            "type": "component",
+            "repeatable": true,
+            "component": "shared.simple-text"
+        }
+    }
+}

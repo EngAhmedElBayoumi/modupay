@@ -1,0 +1,17 @@
+{
+    "collectionName": "components_sections_go_solution_features",
+    "info": {
+        "displayName": "GoSolutionFeature",
+        "icon": "check-circle"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "collectionName": "components_sections_timelines",
+    "info": {
+        "displayName": "Timeline",
+        "icon": "history"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "subtitle": {
+            "type": "string"
+        },
+        "items": {
+            "type": "component",
+            "repeatable": true,
+            "component": "sections.timeline-item"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "collectionName": "components_shared_simple_texts",
+    "info": {
+        "displayName": "SimpleText",
+        "icon": "text-width"
+    },
+    "options": {},
+    "attributes": {
+        "text": {
+            "type": "string",
+            "required": true
+        }
+    }
+}

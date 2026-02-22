@@ -1,0 +1,17 @@
+{
+    "collectionName": "components_sections_stat_cards",
+    "info": {
+        "displayName": "StatCard",
+        "icon": "sort-numeric-up"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "subtitle": {
+            "type": "string"
+        }
+    }
+}

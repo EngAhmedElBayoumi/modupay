@@ -1,0 +1,28 @@
+{
+    "kind": "singleType",
+    "collectionName": "api_solutions_pages",
+    "info": {
+        "singularName": "solutions-page",
+        "pluralName": "solutions-pages",
+        "displayName": "SolutionsPage"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "seo": {
+            "type": "component",
+            "repeatable": false,
+            "component": "shared.seo"
+        },
+        "content": {
+            "type": "dynamiczone",
+            "components": [
+                "shared.hero",
+                "sections.grid",
+                "sections.tabs",
+                "shared.footer-cta"
+            ]
+        }
+    }
+}

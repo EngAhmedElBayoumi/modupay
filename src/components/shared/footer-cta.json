@@ -1,0 +1,22 @@
+{
+    "collectionName": "components_shared_footer_ctas",
+    "info": {
+        "displayName": "FooterCTA",
+        "icon": "bullhorn"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        },
+        "cta": {
+            "type": "component",
+            "repeatable": false,
+            "component": "shared.link"
+        }
+    }
+}

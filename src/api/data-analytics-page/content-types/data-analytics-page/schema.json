@@ -1,0 +1,28 @@
+{
+    "kind": "singleType",
+    "collectionName": "api_data_analytics_pages",
+    "info": {
+        "singularName": "data-analytics-page",
+        "pluralName": "data-analytics-pages",
+        "displayName": "DataAnalyticsPage"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "seo": {
+            "type": "component",
+            "repeatable": false,
+            "component": "shared.seo"
+        },
+        "content": {
+            "type": "dynamiczone",
+            "components": [
+                "shared.hero",
+                "sections.grid",
+                "sections.list",
+                "shared.footer-cta"
+            ]
+        }
+    }
+}

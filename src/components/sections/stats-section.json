@@ -1,0 +1,19 @@
+{
+    "collectionName": "components_sections_stats_sections",
+    "info": {
+        "displayName": "StatsSection",
+        "icon": "chart-bar"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "cards": {
+            "type": "component",
+            "repeatable": true,
+            "component": "sections.stat-card"
+        }
+    }
+}
