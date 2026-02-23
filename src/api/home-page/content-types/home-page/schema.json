@@ -8,26 +8,49 @@
         "description": "ModuPay Home Page content"
     },
     "options": {
-        "draftAndPublish": true
+        "draftAndPublish": true,
+        "i18n": {
+            "localized": true
+        }
+    },
+    "pluginOptions": {
+        "i18n": {
+            "localized": true
+        }
     },
     "attributes": {
         "seo": {
             "type": "component",
             "repeatable": false,
-            "component": "shared.seo"
+            "component": "shared.seo",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "content": {
             "type": "dynamiczone",
             "components": [
                 "shared.hero",
                 "sections.partner-logos",
+                "sections.logo-gallery",
+                "sections.build-section",
+                "sections.platform-overview",
+                "sections.stats-section",
+                "sections.trust-section",
+                "sections.use-cases-section",
+                "sections.go-solution-section",
+                "sections.global-footprint",
                 "sections.grid",
                 "sections.list",
-                "sections.timeline",
-                "sections.tabs",
-                "sections.global-footprint",
                 "shared.footer-cta"
-            ]
+            ],
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         }
     }
 }

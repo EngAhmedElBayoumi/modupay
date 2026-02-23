@@ -7,22 +7,45 @@
         "displayName": "NewsArticle"
     },
     "options": {
-        "draftAndPublish": true
+        "draftAndPublish": true,
+        "i18n": {
+            "localized": true
+        }
+    },
+    "pluginOptions": {
+        "i18n": {
+            "localized": true
+        }
     },
     "attributes": {
         "title": {
             "type": "string",
-            "required": true
+            "required": true,
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "date": {
             "type": "date",
             "required": true
         },
         "summary": {
-            "type": "blocks"
+            "type": "blocks",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "content": {
-            "type": "blocks"
+            "type": "blocks",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "image": {
             "type": "media",
@@ -38,7 +61,12 @@
                 "Award",
                 "Product Launch",
                 "Company News"
-            ]
+            ],
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         }
     }
 }

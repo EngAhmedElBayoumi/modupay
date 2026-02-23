@@ -1,0 +1,674 @@
+{
+    "home-page": {
+        "seo": {
+            "metaTitle": "ModuPay - One Platform, Endless Embedded Experiences",
+            "metaDescription": "Create customized payment experiences with ModuPay's end-to-end payments infrastructure including Card Issuing, Processing & Cloud-Native Digital Solutions.",
+            "allowIndexing": true
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "ONE PLATFORM: Endless embedded experiences empowering Fintechs",
+                "description": [
+                    {
+                        "type": "paragraph",
+                        "children": [
+                            {
+                                "type": "text",
+                                "text": "Create customized experiences with Modupay's end-to-end payments infrastructure including Card Issuing, Processing & Cloud-Native Digital Solutions through industry-leading APIs."
+                            }
+                        ]
+                    }
+                ],
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            },
+            {
+                "__component": "sections.partner-logos",
+                "title": "Leading Banks & Fintechs choose Modupay"
+            },
+            {
+                "__component": "sections.platform-overview",
+                "title": "One Platform, Endless solutions",
+                "description": "Streamline payments and integrations with Modupay's modern API platform, making business growth swift and hassle-free."
+            },
+            {
+                "__component": "sections.grid",
+                "title": "Modupay's Product Suite",
+                "subtitle": "FULLY INTEGRATED END-TO-END PAYMENTS PRODUCTS SUITE",
+                "items": [
+                    {
+                        "title": "Cards",
+                        "description": "Card Production, Card Personalization"
+                    },
+                    {
+                        "title": "Processing",
+                        "description": "Issuing, Acquiring"
+                    },
+                    {
+                        "title": "Digital",
+                        "description": "Portals & Apps, Transaction Services, Gateways"
+                    },
+                    {
+                        "title": "VAS",
+                        "description": "Security & Risk, Analytics"
+                    }
+                ]
+            },
+            {
+                "__component": "sections.build-section",
+                "title": "It's Time To Build",
+                "description": "Start, build & empower your business through comprehensive payment solutions.",
+                "featureCards": [
+                    {
+                        "title": "150+ APIs"
+                    },
+                    {
+                        "title": "TOKENIZATION"
+                    },
+                    {
+                        "title": "BIN SPONSORSHIP"
+                    },
+                    {
+                        "title": "Portals & Apps"
+                    },
+                    {
+                        "title": "Fraud & Risk Management"
+                    },
+                    {
+                        "title": "Data Insights"
+                    },
+                    {
+                        "title": "Card Controls"
+                    }
+                ]
+            },
+            {
+                "__component": "sections.stats-section",
+                "title": "Modupay in Numbers",
+                "cards": [
+                    {
+                        "title": "10m+",
+                        "subtitle": "Cards Hosted"
+                    },
+                    {
+                        "title": "40+",
+                        "subtitle": "Countries"
+                    },
+                    {
+                        "title": "10b+ USD",
+                        "subtitle": "Volumes Processed"
+                    },
+                    {
+                        "title": "3 Decades",
+                        "subtitle": "Experience"
+                    },
+                    {
+                        "title": "200+",
+                        "subtitle": "Banks & Fintechs"
+                    }
+                ]
+            },
+            {
+                "__component": "sections.list",
+                "title": "Launch and scale embedded Payments and financial services",
+                "items": [
+                    {
+                        "title": "End-to-end Payments Ecosystem",
+                        "description": "Modupay's market experience has been built on over 3 decades of trust, providing a one-stop-shop payments ecosystem - including card issuing, processing & digital solutions to 200+ banks, 40+ FinTechs, & all major Payment Schemes."
+                    },
+                    {
+                        "title": "Digital First",
+                        "description": "Modupay's platform helps banks and fintechs offer digital-first experiences to their customers ranging from full digital onboarding to card issuance, card controls, mobile payments and many more."
+                    },
+                    {
+                        "title": "Region-wide Connection",
+                        "description": "A solidified presence in 40+ countries, serving markets across the Middle East, Africa, & Eastern Europe."
+                    },
+                    {
+                        "title": "Flexible, scalable & secure solutions",
+                        "description": "Our modular product suite combines multiple processing, seamless integrations and delivery models to fit varying customer needs, with built-in regulatory PCI compliant and bank-grade security certifications."
+                    }
+                ]
+            },
+            {
+                "__component": "sections.global-footprint",
+                "title": "Global Footprint",
+                "description": "With offices in 5+ countries, a growing team of 600+, offering global payment solutions."
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "about-page": {
+        "seo": {
+            "metaTitle": "About ModuPay - The Future of Payments",
+            "metaDescription": "Modupay is the leading payments tech enabler across the MEA region.",
+            "allowIndexing": true
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "The Future of Payments, Today.",
+                "subtitle": "We build products that solve the biggest challenges in financial services."
+            },
+            {
+                "__component": "shared.rich-text",
+                "body": "## About Us\n\nModupay is the leading payments tech enabler across the Middle East and Africa, empowering banks, fintechs, telcos, and non-banking financial institutions to build, launch, and operate payment products with greater flexibility and control.\n\n### Detailed Content\n\nWith more than 30 years of experience in the payments ecosystem, Modupay supports partners across the full payments lifecycle. Headquartered in Cairo, Egypt, Modupay operates in more than 40 countries and is backed by a team of over 620 professionals."
+            },
+            {
+                "__component": "sections.grid",
+                "title": "Our Values",
+                "items": [
+                    {
+                        "title": "AGILITY",
+                        "description": "WE ACCELERATE TOGETHER."
+                    },
+                    {
+                        "title": "INNOVATION",
+                        "description": "WE LOOK FOR WHAT’S NEW."
+                    },
+                    {
+                        "title": "INTEGRITY",
+                        "description": "WE DO THE RIGHT THING."
+                    },
+                    {
+                        "title": "COLLABORATION",
+                        "description": "WE MOVE TOGETHER."
+                    },
+                    {
+                        "title": "CUSTOMER CENTRICITY",
+                        "description": "WE GO THE EXTRA MILE."
+                    }
+                ]
+            },
+            {
+                "__component": "sections.timeline",
+                "title": "Our History",
+                "subtitle": "Transforming the payments industry for 35+ years. Our journey from paper to plastic to virtual.",
+                "items": [
+                    {
+                        "title": "2003",
+                        "description": "Masria Card Set-Up."
+                    },
+                    {
+                        "title": "2007",
+                        "description": "Schemes acquiring (VISA & MasterCard Accreditation) + End-to-End Manufacturing & Personalization."
+                    },
+                    {
+                        "title": "2008",
+                        "description": "Phase I - Family Card Project (National Subsidy Project) / Metro Contactless Cards."
+                    },
+                    {
+                        "title": "2012",
+                        "description": "The Kick-Off, moving from cash to exporting payment cards to more than 6 countries."
+                    },
+                    {
+                        "title": "2017",
+                        "description": "Exporting payment cards To 30 countries & 170+ banks across Africa & GCC."
+                    },
+                    {
+                        "title": "2019",
+                        "description": "Factory Expansion & Extensive growth in card manufacturing & exporting."
+                    },
+                    {
+                        "title": "2020",
+                        "description": "Investor onboarding (AfricInvest)."
+                    },
+                    {
+                        "title": "2021",
+                        "description": "Launching Modupay - enabling the holding group, to become the one-stop-shop for (Card Issuing, Processing & Digital Payments)."
+                    },
+                    {
+                        "title": "2022",
+                        "description": "Modupay acquires the highest market share of issuing / processing with Fintechs in Egypt."
+                    },
+                    {
+                        "title": "2023",
+                        "description": "30+ Institutions running on Modupay Platform & 300% increase in transactions processed."
+                    },
+                    {
+                        "title": "2024",
+                        "description": "Modupay recognized as one of the TOP 50 FINTECHS (FORBES MENA). More than 65+ banks & fintechs empowered by Modupay processing platform."
+                    }
+                ]
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "product-page": {
+        "seo": {
+            "metaTitle": "ModuPay Products",
+            "metaDescription": "Discover our digital payment solutions."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "Elevate your business.",
+                "subtitle": "Modupay Prism",
+                "description": [
+                    {
+                        "type": "paragraph",
+                        "children": [
+                            {
+                                "type": "text",
+                                "text": "Launching new and innovative digital payment solutions at unparalleled speed and enhanced efficiency."
+                            }
+                        ]
+                    }
+                ],
+                "cta": {
+                    "label": "Get Started",
+                    "url": "/contact"
+                }
+            },
+            {
+                "__component": "sections.platform-overview",
+                "title": "Modupay Prism Ecosystem",
+                "description": "Unlock the potential of digital transactions with our wide product range at Modupay."
+            },
+            {
+                "__component": "sections.tabs",
+                "title": "Ecosystem Overview",
+                "items": [
+                    {
+                        "title": "Cards",
+                        "description": "Our product range includes dual interface, multi-application cards, metal cards, eco-friendly cards and wearables, catering to various preferences."
+                    },
+                    {
+                        "title": "Processing",
+                        "description": "Issuing, Acquiring"
+                    },
+                    {
+                        "title": "Digital",
+                        "description": "Portals & Apps, Transaction Services, Gateways"
+                    },
+                    {
+                        "title": "VAS",
+                        "description": "Security & Risk, Analytics"
+                    }
+                ]
+            },
+            {
+                "__component": "sections.grid",
+                "title": "Modupay's Product Suite",
+                "items": [
+                    {
+                        "title": "Payments",
+                        "description": "Learn More"
+                    },
+                    {
+                        "title": "Digital",
+                        "description": "Learn More"
+                    },
+                    {
+                        "title": "VAS",
+                        "description": "Learn More"
+                    }
+                ]
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "solutions-page": {
+        "seo": {
+            "metaTitle": "ModuPay Solutions",
+            "metaDescription": "Empowering Banks and Fintechs."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "Seamless. Scalable. Secure. Payment Solutions",
+                "subtitle": "Modupay is committed to empowering Banks, Fintechs, SMEs & Financial Institutions with an array of frictionless payment experiences.",
+                "cta": {
+                    "label": "Get Started",
+                    "url": "/contact"
+                }
+            },
+            {
+                "__component": "sections.platform-overview",
+                "title": "Your one–stop destination for payment processing",
+                "description": "Transform your payment experience with Modupay’s all-in-one payments platform, providing businesses with the tools necessary to seamlessly run their businesses."
+            },
+            {
+                "__component": "sections.grid",
+                "title": "Use cases",
+                "items": [
+                    {
+                        "title": "BNPL (Takka)",
+                        "description": "Open-loop Meeza card for Takka and Shari’ah-compliant financing."
+                    },
+                    {
+                        "title": "Payroll (Halan)",
+                        "description": "Halan Prepaid Card for loan disbursements and payments."
+                    },
+                    {
+                        "title": "Community (Fawry)",
+                        "description": "Fawry’s Meeza Prepaid Card for cross-selling financial services."
+                    },
+                    {
+                        "title": "Payments",
+                        "description": "General payment solutions."
+                    },
+                    {
+                        "title": "Multi-Currency",
+                        "description": "Multi-currency card solutions."
+                    },
+                    {
+                        "title": "Loyalty & Rewards",
+                        "description": "Loyalty program solutions."
+                    }
+                ]
+            },
+            {
+                "__component": "sections.tabs",
+                "title": "Modupay-GO SOLUTIONS",
+                "items": [
+                    {
+                        "title": "DIGITAL-GO",
+                        "description": "Modupay Digital-Go leverages Modupay's fully-featured White Label App with our cards, digital, processing, and VAS products."
+                    },
+                    {
+                        "title": "CORPORATE-GO",
+                        "description": "Tailored solutions for corporate entities."
+                    },
+                    {
+                        "title": "SME-GO",
+                        "description": "Simplified payment processing for small businesses."
+                    }
+                ]
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "cards-page": {
+        "seo": {
+            "metaTitle": "ModuPay Cards",
+            "metaDescription": "A Digital-First Card Experience."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "A Digital-First Card Experience",
+                "subtitle": "Let’s process, personalize & issue cards",
+                "description": [
+                    {
+                        "type": "paragraph",
+                        "children": [
+                            {
+                                "type": "text",
+                                "text": "Modupay offers a turnkey Card-as-a-Service solution giving you everything needed to issue cards. From processing, 3DS, Fraud Management, E-PIN solutions. Get the full payment processing services in one place."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "__component": "sections.platform-overview",
+                "title": "A suite of next-gen card processing solutions",
+                "description": "We offer a wide range of card solutions empowering financial institutions. Our solutions include physical cards, single or multi-use cards and virtual cards."
+            },
+            {
+                "__component": "sections.tabs",
+                "title": "Explore the features and benefits of our card products",
+                "items": [
+                    {
+                        "title": "Credit Cards",
+                        "description": "Set credit limits, flexible fee options, and competitive interest rates."
+                    },
+                    {
+                        "title": "Prepaid & Debit Cards",
+                        "description": "Instant issuance and comprehensive management tools."
+                    }
+                ]
+            },
+            {
+                "__component": "sections.grid",
+                "title": "Use cases",
+                "items": [
+                    {
+                        "title": "MIDBANK Visa Credit Cards",
+                        "description": "Tailored reward program and full card issuing process."
+                    },
+                    {
+                        "title": "Prime Bank Prepaid Card",
+                        "description": "Multi-currency prepaid card in Kenya."
+                    },
+                    {
+                        "title": "Fawry",
+                        "description": "Meeza Prepaid Card and mobile app integration."
+                    },
+                    {
+                        "title": "IDB",
+                        "description": "Debit Card product and core banking integration."
+                    }
+                ]
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "careers-page": {
+        "seo": {
+            "metaTitle": "Careers at ModuPay",
+            "metaDescription": "Join our team."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "Ready to Advance Your Career in the Payments Industry",
+                "cta": {
+                    "label": "Join our team",
+                    "url": "#jobs"
+                }
+            },
+            {
+                "__component": "shared.rich-text",
+                "body": "## Join our team\n\nAt Modupay, we are building the future of payments. We look for passionate individuals who want to make a difference in the financial technology space."
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "data-analytics-page": {
+        "seo": {
+            "metaTitle": "ModuPay Analytics",
+            "metaDescription": "Unlock deeper insights."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "Unlock deeper Transaction Insights",
+                "subtitle": "Take your card product to the next level with real-time, granular insights that drive profitability, engagement, and personalization."
+            },
+            {
+                "__component": "sections.grid",
+                "title": "Data-Driven Success",
+                "items": [
+                    {
+                        "title": "Know Your Portfolio",
+                        "description": "Monitor card and transaction growth."
+                    },
+                    {
+                        "title": "Know Your Customers Better",
+                        "description": "Identify cardholders for upgrades."
+                    },
+                    {
+                        "title": "Know Your Partners",
+                        "description": "Personalize loyalty programs."
+                    }
+                ]
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "leadership-page": {
+        "seo": {
+            "metaTitle": "ModuPay Leadership",
+            "metaDescription": "Meet our team."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "Company",
+                "subtitle": "Our Executive Team"
+            },
+            {
+                "__component": "sections.grid",
+                "title": "Our Executive Team",
+                "items": [
+                    {
+                        "title": "Ahmed Nafie",
+                        "description": "Chief Executive Officer"
+                    },
+                    {
+                        "title": "Ahmed Askar",
+                        "description": "Chief Financial Officer"
+                    }
+                ]
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "news-page": {
+        "seo": {
+            "metaTitle": "ModuPay News",
+            "metaDescription": "Latest updates."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "News"
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "mobile-app-page": {
+        "seo": {
+            "metaTitle": "ModuPay Mobile App",
+            "metaDescription": "White-label mobile app."
+        },
+        "content": [
+            {
+                "__component": "shared.hero",
+                "title": "Unlock new opportunities for growth",
+                "subtitle": "Your new mobile app",
+                "description": [
+                    {
+                        "type": "paragraph",
+                        "children": [
+                            {
+                                "type": "text",
+                                "text": "Elevate customer satisfaction, engagement and loyalty with our customizable white-label mobile app."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "__component": "sections.platform-overview",
+                "title": "A customizable, modern, and fully featured mobile application",
+                "description": "The app allows institutions to elevate user experiences while maintaining brand identity."
+            },
+            {
+                "__component": "shared.footer-cta",
+                "title": "Start expanding your financial frontier",
+                "description": "Get in touch to discover limitless payment possibilities with Modupay",
+                "cta": {
+                    "label": "Let's Talk",
+                    "url": "/contact"
+                }
+            }
+        ]
+    },
+    "global-setting": {
+        "siteName": "ModuPay",
+        "footerLinks": [
+            {
+                "label": "Home",
+                "url": "/"
+            },
+            {
+                "label": "About Us",
+                "url": "/about"
+            }
+        ],
+        "socialLinks": [
+            {
+                "label": "LinkedIn",
+                "url": "https://linkedin.com/company/modupay"
+            }
+        ]
+    }
+}

@@ -7,22 +7,41 @@
         "displayName": "MobileAppPage"
     },
     "options": {
-        "draftAndPublish": true
+        "draftAndPublish": true,
+        "i18n": {
+            "localized": true
+        }
+    },
+    "pluginOptions": {
+        "i18n": {
+            "localized": true
+        }
     },
     "attributes": {
         "seo": {
             "type": "component",
             "repeatable": false,
-            "component": "shared.seo"
+            "component": "shared.seo",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "content": {
             "type": "dynamiczone",
             "components": [
                 "shared.hero",
+                "sections.platform-overview",
                 "sections.grid",
                 "sections.list",
                 "shared.footer-cta"
-            ]
+            ],
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         }
     }
 }

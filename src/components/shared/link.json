@@ -6,17 +6,18 @@
     },
     "options": {},
     "attributes": {
-        "text": {
+        "label": {
             "type": "string",
-            "required": true
+            "required": true,
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "url": {
             "type": "string",
             "required": true
-        },
-        "isExternal": {
-            "type": "boolean",
-            "default": false
         }
     }
 }

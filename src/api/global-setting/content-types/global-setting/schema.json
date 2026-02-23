@@ -7,12 +7,25 @@
         "displayName": "GlobalSetting"
     },
     "options": {
-        "draftAndPublish": false
+        "draftAndPublish": false,
+        "i18n": {
+            "localized": true
+        }
+    },
+    "pluginOptions": {
+        "i18n": {
+            "localized": true
+        }
     },
     "attributes": {
         "siteName": {
             "type": "string",
-            "required": true
+            "required": true,
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "logo": {
             "type": "media",
@@ -31,12 +44,37 @@
         "footerLinks": {
             "type": "component",
             "repeatable": true,
-            "component": "shared.link"
+            "component": "shared.link",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "socialLinks": {
             "type": "component",
             "repeatable": true,
-            "component": "shared.link"
+            "component": "shared.link",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
+        },
+        "googleAnalyticsID": {
+            "type": "string"
+        },
+        "facebookPixelID": {
+            "type": "string"
+        },
+        "headerScripts": {
+            "type": "text"
+        },
+        "footerScripts": {
+            "type": "text"
+        },
+        "robotsTxt": {
+            "type": "text"
         }
     }
 }

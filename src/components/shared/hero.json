@@ -8,18 +8,38 @@
     "attributes": {
         "title": {
             "type": "string",
-            "required": true
+            "required": true,
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "subtitle": {
-            "type": "string"
+            "type": "string",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "description": {
-            "type": "blocks"
+            "type": "blocks",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "cta": {
             "type": "component",
             "repeatable": false,
-            "component": "shared.link"
+            "component": "shared.link",
+            "pluginOptions": {
+                "i18n": {
+                    "localized": true
+                }
+            }
         },
         "backgroundImage": {
             "type": "media",
